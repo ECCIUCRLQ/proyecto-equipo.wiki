@@ -1,3 +1,5 @@
+
+***
 ### Etapa I - Valoración preliminar
 
 - Programación en lenguajes de alto nivel (C/C++, Python, …)
@@ -15,3 +17,4 @@
 - Capacidad de planificación y desarrollo de proyectos
 - Capacidad de investigación
 - Implementación de conceptos aprendidos  del curso Lenguaje Ensamblador
+

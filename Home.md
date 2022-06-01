@@ -1,4 +1,4 @@
-Welcome to the proyecto-equipo wiki!
+**Wiki del equipo - "equipo"
 
 
 Temas aprendidos

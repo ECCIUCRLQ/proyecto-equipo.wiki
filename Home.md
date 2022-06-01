@@ -1,4 +1,4 @@
-# Wiki del equipo - "equipo"
+# Wiki del equipo - "Equipo"
 
 
 Temas aprendidos

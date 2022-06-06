@@ -1,1 +1,3 @@
-test
+DML es un lenguaje especializado de manipulación de datos, se conoce como Device Modelling Language en inglés (DML), este es un lenguaje comparable al C, enfocado en el uso de creación de dispositivos por medio de la herramienta Simics.    
+La estructura de DML es muy similar a la de C, DML diferencia entre contexto de objeto y contexto de C, por ejemplo, algunos comandos de C como _register, signed_ y _unsigned_ son usables como identificadores en algunos contextos, mientras _bank_, _event_ y _data_ se pueden usar en todos los contextos.   
+ DML usa un sistema de modulos, donde un module es cualquier archivo fuente que se puede utilizar usando _import._

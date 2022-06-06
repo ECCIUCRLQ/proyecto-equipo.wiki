@@ -1,0 +1,2 @@
+## ¿Qué es simics?
+Simics es un simulador utilizado para el modelaje de dispositivos utilizando el lenguaje DML, Simics permite al usuario emular plataformas y construir dispositivos utilizando estas plataformas y simular su uso por medio del programa.

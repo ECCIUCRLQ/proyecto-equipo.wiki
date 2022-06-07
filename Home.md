@@ -1,11 +1,3 @@
 # Wiki del equipo - "Equipo"
 
-
-Temas aprendidos
-
-
-Detalles
-
-
-
-Información extra
+Esta wiki comprende todos los temas utilizados en el desarrollo del proyecto, introduce temas y datos relevantes de una forma corta y concisa. 

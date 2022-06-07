@@ -1,3 +1,4 @@
+Un filtro es un efecto el cual se aplica a una imagen y/o fotografía para cambiar su apariencia.
 Se investiga y preparan 7 filtros diferentes, dependiendo de su factibilidad en este proyecto se escogerán los que sean posibles de implementar para efectos de este curso.  
 
 <details> 

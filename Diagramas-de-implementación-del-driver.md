@@ -1,1 +1,6 @@
-![177070889-e2455d9b-5bda-4249-bf62-c6974d1bd083](https://user-images.githubusercontent.com/56287760/177221441-72b70736-18f1-40e9-8592-9c5f75a06ff8.png)
+# Diagrama de funcionamiento general del dispositivo
+![Diagrama drawio (1)](https://user-images.githubusercontent.com/84419673/177070889-e2455d9b-5bda-4249-bf62-c6974d1bd083.png)
+
+# Diagrama de enfoque sobre el proceso de aplicación de filtros
+
+![OEWpaUp](https://user-images.githubusercontent.com/56287760/177221893-4b68615a-3e79-4cae-a35b-4994c9fddd31.png)

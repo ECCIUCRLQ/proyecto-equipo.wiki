@@ -7,3 +7,4 @@
 7. https://olegkutkov.me/2018/03/14/simple-linux-character-device-driver/
 8. https://olegkutkov.me/2021/01/07/writing-a-pci-device-driver-for-linux/
 9. https://betontalpfa.medium.com/oh-no-i-need-to-write-a-pci-driver-2b389720a9d0
+10. https://www.techtarget.com/searchdatacenter/definition/kernel

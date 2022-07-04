@@ -1,1 +1,2 @@
-lorem ipsum
+Un driver es la forma de comunicar un dispositivo con la maquina.
+El driver es comúnmente diseñado por la misma compañia que diseña el dispositivo, el [driver](https://github.com/ECCIUCRLQ/proyecto-equipo/wiki/Kernel) se comunica con el kernel y por ese medio, se comunica con el sistema operativo, el cual permite que el dispositivo sea reconocido.

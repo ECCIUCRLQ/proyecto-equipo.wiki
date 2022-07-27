@@ -34,3 +34,29 @@
 
 
 </ul>
+
+<ul>
+  <li>Etapa III
+    <ul>
+
+
+- Entendimiento de la estructura base de un dispositivo Driver
+- Conocimiento basico en programacion C con Linux (Kernel)
+- Bueno manejo/control en cuanto a la comunicacion del PCI al Driver
+- Creación de diagramas y/o imágenes para comunicar una idea o plan.
+
+
+</ul>
+
+<ul>
+  <li>Etapa IV
+    <ul>
+
+
+- Dominio en lenguaje ensamblador x64-x86
+- Previo conocimiento adquirido en la Etapa III sobre programacion en Kernel (linux)
+- Entendimiento de la conexion entre dispositivo PCI, Driver y aplicacion de filtros
+- Matematica necesaria operaciones para cambiar valores RGB
+
+
+</ul>

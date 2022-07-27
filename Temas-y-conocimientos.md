@@ -21,8 +21,11 @@
 </ul>
 
 
+
+
+
 <ul>
-  <li>Etapa II
+  <li>Etapa II   
     <ul>
 
 
@@ -30,33 +33,36 @@
 - Entendimiento y aplicación de los conceptos de driver, virtualización y protocolo
 - Uso de los conceptos anteriores para formular código base tomando en cuenta que estos conceptos serán aplicados en futuras etapas
 - Programación en SIMICS
-- Uso de DML
+- Uso de DML</li>
+
+</ul>   
+  
 
 
-</ul>
 
-<ul>
-  <li>Etapa III
+<ul>  
+  <li>Etapa III 
     <ul>
 
 
 - Entendimiento de la estructura base de un dispositivo Driver
 - Conocimiento basico en programacion C con Linux (Kernel)
 - Bueno manejo/control en cuanto a la comunicacion del PCI al Driver
-- Creación de diagramas y/o imágenes para comunicar una idea o plan.
+- Creación de diagramas y/o imágenes para comunicar una idea o plan.</li>
 
 
 </ul>
 
 <ul>
   <li>Etapa IV
-    <ul>
+
+    
 
 
 - Dominio en lenguaje ensamblador x64-x86
 - Previo conocimiento adquirido en la Etapa III sobre programacion en Kernel (linux)
 - Entendimiento de la conexion entre dispositivo PCI, Driver y aplicacion de filtros
-- Matematica necesaria operaciones para cambiar valores RGB
+- Matematica necesaria operaciones para cambiar valores RGB</li>
 
 
 </ul>

@@ -9,3 +9,4 @@
 9. https://betontalpfa.medium.com/oh-no-i-need-to-write-a-pci-driver-2b389720a9d0
 10. https://www.techtarget.com/searchdatacenter/definition/kernel
 11. https://docs.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/what-is-a-driver-
+12. https://www.ctr.unican.es/asignaturas/Ingenieria_Software_4_F/Doc/M7_09_VerificacionValidacion-2011.pdf
